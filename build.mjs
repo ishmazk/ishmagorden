@@ -171,7 +171,7 @@ function layout({ url, title, desc, body, ld = [], crumbs = null, ogImage = null
 <html lang="id">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">${site.googleVerifikasi ? `<meta name="google-site-verification" content="${esc(site.googleVerifikasi)}">` : ''}
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 ${noindex ? '<meta name="robots" content="noindex,follow">' : '<meta name="robots" content="index,follow,max-image-preview:large">'}
