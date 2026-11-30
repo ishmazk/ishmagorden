@@ -344,6 +344,8 @@ function pageProduk(p) {
     priceHtml = `<h2>Harga katalog</h2>` + (isKain ? priceTable(rows, 'kain') : motor.map((m) => `<h3>${esc({ Motor: 'Motor', Controller: 'Remote / kontroler', Track: 'Rel (track)' }[m.j])}</h3>${priceTable(m.r, 'motor')}`).join('')) + srcNote(rows);
     if (isKain) priceHtml += `<p class="src">${esc(ket[0])}</p>`;
     if (p.motorized) priceHtml += `<h3>Biaya pemasangan motorized</h3>${priceTable(biayaMotor, 'biaya')}${srcNote(biayaMotor)}<div class="notice"><strong>Ketentuan (sesuai katalog):</strong><ul>${ket.slice(2).map((k) => `<li>${esc(k)}</li>`).join('')}</ul></div>`;
+  } else if (p.harga_kisaran && p.harga_kisaran.length) {
+    priceHtml = `<h2>Kisaran harga</h2><div class="tw"><table><thead><tr><th>Jenis</th><th>Harga</th></tr></thead><tbody>${p.harga_kisaran.map((r) => `<tr><td><strong>${esc(r.jenis)}</strong>${r.catatan ? `<br><small>${esc(r.catatan)}</small>` : ''}</td><td class="pr">${esc(r.harga)}</td></tr>`).join('')}</tbody></table></div><p class="micro">${esc(p.harga_catatan || '')}</p>`;
   } else if (p.slug === 'gorden-custom' && hargaCustomHtml('')) {
     priceHtml = hargaCustomHtml('');
   } else {
@@ -358,10 +360,11 @@ function pageProduk(p) {
 <div class="prose">${list('Spesifikasi', p.spesifikasi)}${list('Pilihan warna', p.warna)}${list('Informasi ukuran', p.ukuran)}
 <h3>Tanya atau pesan</h3><div class="actions">${waBtn(`Halo ISHMA Gorden, saya ingin menanyakan harga dan ketersediaan ${p.nama}.`, 'Tanya harga & stok')}${waBtn(`Halo ISHMA Gorden, saya ingin konsultasi pilihan warna dan model untuk ${p.nama}.`, 'Konsultasi warna', 'btn btn-line')}</div>
 <p class="micro">Kirim ukuran jendela dan foto ruangan agar konsultasi lebih cepat.</p></div></div>
+${p.galeri && p.galeri.length ? `<h2 style="margin-top:46px">Contoh kain ${esc(p.nama.toLowerCase())}</h2><p class="micro">Foto sampel kain di ISHMA Gorden. Ketuk foto untuk memperbesar.</p><div class="gal">${p.galeri.filter((g) => exists('assets/images/' + g.file)).map((g) => figHtml({ rel: g.file, alt: g.alt, judul: g.judul })).join('')}</div>` : ''}
 <div class="prose" style="max-width:none;margin-top:46px">${priceHtml}</div>
 ${rel.length ? `<h2 style="margin-top:56px">Produk terkait</h2><div class="grid g3">${rel.map(prodCard).join('')}</div>` : ''}</div>
 ${ctaBand('Konsultasi', `Tertarik dengan ${p.nama}?`, 'Kami bantu cek ketersediaan dan arahkan pilihan yang cocok untuk ruangan Anda.', `Halo ISHMA Gorden, saya tertarik dengan ${p.nama}. Mohon info lebih lanjut.`)}`;
-  const ld = [{ '@type': 'Product', name: p.nama, description: p.deskripsi, category: kat.nama, brand: { '@type': 'Brand', name: 'Sharp Point' }, url: abs(`/produk/${p.slug}/`), ...(p.foto && exists('assets/images/' + p.foto) ? { image: abs('/assets/images/' + p.foto) } : {}) }];
+  const ld = [{ '@type': 'Product', name: p.nama, description: p.deskripsi, category: kat.nama, brand: { '@type': 'Brand', name: 'Sharp Point' }, url: abs(`/produk/${p.slug}/`), ...(p.galeri && p.galeri.length ? { image: [p.foto, ...p.galeri.map((g) => g.file)].filter((f) => f && exists('assets/images/' + f)).map((f) => abs('/assets/images/' + f)) } : p.foto && exists('assets/images/' + p.foto) ? { image: abs('/assets/images/' + p.foto) } : {}) }];
   layout({ url: `/produk/${p.slug}/`, title: `${p.nama} - ISHMA Gorden Banyuwangi`, desc: `${p.nama}: ${p.deskripsi}`.slice(0, 158), body, ld, crumbs });
 }
 

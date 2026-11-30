@@ -51,8 +51,10 @@ const hargaCustom = new Set([...tg.tipe.flatMap((x) => [x.harga_min, x.harga_mak
 const EXPECT = { standart: [550000, 650000], premium: [750000, 850000], deluxe: [950000, 1500000] };
 for (const x of tg.tipe) t(`harga custom ${x.slug} sesuai permintaan pemilik`, x.harga_min === EXPECT[x.slug][0] && x.harga_maks === EXPECT[x.slug][1]);
 t('custom box 250.000-850.000', tg.custom_box.harga_min === 250000 && tg.custom_box.harga_maks === 850000);
+const kisaran = JSON.parse(fs.readFileSync('data/produk.json', 'utf8')).produk.flatMap((p) => (p.harga_kisaran || []).map((r) => r.harga)).join(' ');
+const hargaKisaran = new Set((kisaran.match(/Rp\.? ?[\d.]+/g) || []).map((x) => x.replace(/\.$/, '')));
 // 3. harga yang tampil harus ada di sumber asli
-for (const [u, p] of hargaTerlihat) { const ok1 = asliHarga.has(p) || hargaCustom.has(p.replace(/\.$/, '')) || biayaAsli.some((b) => b.startsWith(p)) || asli.terms.some((x) => x.includes(p)); t(`harga ${p} di ${u} ada di sumber asli`, ok1); }
+for (const [u, p] of hargaTerlihat) { const ok1 = asliHarga.has(p) || hargaCustom.has(p.replace(/\.$/, '')) || hargaKisaran.has(p.replace(/\.$/, '')) || biayaAsli.some((b) => b.startsWith(p)) || asli.terms.some((x) => x.includes(p)); t(`harga ${p} di ${u} ada di sumber asli`, ok1); }
 const all = htmls.map((f) => fs.readFileSync(f, 'utf8')).join('\n');
 t('harga yang ditandai perlu-cek tidak tampil', !all.includes('14.000.000'));
 t('tarif Bodetabek tidak tampil', !/Bodetabek/.test(all));

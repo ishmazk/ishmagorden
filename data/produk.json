@@ -179,14 +179,84 @@
       "slug": "vitrase-ishma",
       "nama": "Vitrase",
       "kategori": "vitrase",
-      "deskripsi": "Vitrase untuk menyaring cahaya dan menjaga privasi. Beberapa koleksi pada kategori Gorden Kain memiliki varian vitrase (misalnya Snow Vitrage dan Lumiere varian Vitrase). Varian lain mengikuti katalog dan ketersediaan.",
+      "deskripsi": "Vitrase untuk menyaring cahaya dan menjaga privasi. Tersedia kain vitrase polos dan bermotif dalam pilihan meteran maupun ukuran besar. Beberapa koleksi pada kategori Gorden Kain juga memiliki varian vitrase (misalnya Snow Vitrage dan Lumiere varian Vitrase).",
       "spesifikasi": [],
       "warna": [],
       "ukuran": [],
       "foto": "gallery/premium/gorden-vitrase-cokelat-ishma-gorden.jpg",
       "alt": "Gorden cokelat dan vitrase putih pada jendela, hasil pemasangan ISHMA Gorden",
       "harga": "",
-      "biaya_jahit": false
+      "biaya_jahit": false,
+      "galeri": [
+        {
+          "file": "products/vitrase/vitrase-01.jpg",
+          "judul": "Kode 1-1",
+          "alt": "Contoh kain vitrase putih motif bunga besar bergaya klasik, kode 1-1"
+        },
+        {
+          "file": "products/vitrase/vitrase-02.jpg",
+          "judul": "Kode 1-2",
+          "alt": "Contoh kain vitrase putih motif sulur klasik, kode 1-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-03.jpg",
+          "judul": "Kode 2-2",
+          "alt": "Contoh kain vitrase putih motif daun dan bunga, kode 2-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-04.jpg",
+          "judul": "Kode 2-1",
+          "alt": "Contoh kain vitrase putih motif daun merambat, kode 2-1"
+        },
+        {
+          "file": "products/vitrase/vitrase-05.jpg",
+          "judul": "Kode 3-1 dan 3-2",
+          "alt": "Contoh kain vitrase putih bertekstur serat kayu vertikal, kode 3-1 dan 3-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-06.jpg",
+          "judul": "Kode 4-1 dan 4-2",
+          "alt": "Contoh kain vitrase putih bertekstur seperti kulit retak halus, kode 4-1 dan 4-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-07.jpg",
+          "judul": "Kode 5-1 dan 5-2",
+          "alt": "Contoh kain vitrase putih motif pusaran daun, kode 5-1 dan 5-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-08.jpg",
+          "judul": "Kode 6-1 dan 6-2",
+          "alt": "Contoh kain vitrase putih motif garis bergelombang, kode 6-1 dan 6-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-09.jpg",
+          "judul": "Kode 7-1 dan 7-2",
+          "alt": "Contoh kain vitrase putih polos bertekstur halus, kode 7-1 dan 7-2"
+        },
+        {
+          "file": "products/vitrase/vitrase-10.jpg",
+          "judul": "Kode 8-1 dan 8-2",
+          "alt": "Contoh kain vitrase putih bertekstur goresan halus, kode 8-1 dan 8-2"
+        }
+      ],
+      "harga_kisaran": [
+        {
+          "jenis": "Kain vitrase meteran / polos standar",
+          "harga": "Mulai sekitar Rp14.000 – Rp30.000",
+          "catatan": "Kain vitrase polos atau meteran dengan lebar standar."
+        },
+        {
+          "jenis": "Vitrase motif / ukuran lebar lebih besar",
+          "harga": "Sekitar Rp25.000 – Rp95.000+",
+          "catatan": "Misalnya motif bunga tulip, matahari, atau lebar 2–4 meter."
+        },
+        {
+          "jenis": "Vitrase merek / custom / ready-made ukuran besar",
+          "harga": "Bisa mencapai Rp349.000 – Rp419.000 per lembar",
+          "catatan": "Misalnya tirai vitrase ukuran 280x250 cm."
+        }
+      ],
+      "harga_catatan": "Harga berupa kisaran dan menyesuaikan motif, lebar, serta ketersediaan kain. Konfirmasi harga pasti melalui WhatsApp."
     },
     {
       "slug": "roller-blinds",
