@@ -5,7 +5,7 @@ const DIST = path.join(ROOT, 'dist');
 let fail = 0, ok = 0; const out = [];
 const t = (name, cond, detail = '') => { if (cond) { ok++; } else { fail++; out.push(`GAGAL: ${name} ${detail}`); } };
 const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]));
-const files = walk(DIST); const htmls = files.filter((f) => f.endsWith('.html'));
+const files = walk(DIST); const htmls = files.filter((f) => f.endsWith('.html') && !/\/google[0-9a-f]+\.html$/i.test(f)); // file verifikasi Google bukan halaman
 const rel = (f) => '/' + path.relative(DIST, f).replace(/index\.html$/, '').replace(/\\/g, '/');
 const resolveUrl = (u) => { let p = u.split('#')[0].split('?')[0]; if (!p) return true; if (p.endsWith('/')) p += 'index.html'; return fs.existsSync(path.join(DIST, p)); };
 const WA = '6282331219722';

@@ -499,6 +499,8 @@ copyDir(path.join(ROOT, 'assets'), path.join(DIST, 'assets'));
 // sitemap & robots
 const idx = pages.filter((p) => !p.noindex);
 fs.writeFileSync(path.join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${idx.map((p) => `  <url><loc>${abs(p.url)}</loc><lastmod>${TODAY}</lastmod></url>`).join('\n')}\n</urlset>\n`);
+// file verifikasi Google Search Console (google*.html di folder utama) disalin apa adanya ke akar situs
+for (const f of fs.readdirSync('.')) if (/^google[0-9a-f]+\.html$/i.test(f)) fs.copyFileSync(f, path.join(DIST, f));
 fs.writeFileSync(path.join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n${BASE ? `\nSitemap: ${BASE}/sitemap.xml\n` : ''}`);
 
 console.log(`OK: ${pages.length} halaman, ${gallery.length} foto galeri, ${articles.length} artikel, ${hargaTampil.length}/${hargaData.harga.length} baris harga ditampilkan.`);
