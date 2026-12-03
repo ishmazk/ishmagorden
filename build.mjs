@@ -529,7 +529,9 @@ ${ctaBand('Konsultasi', `Tertarik gorden untuk ${w.nama}?`, 'Kirim ukuran jendel
 function pageArtikelIndex() {
   const crumbs = [['Beranda', '/'], ['Artikel', '/artikel/']];
   const body = `${pageHero(crumbs, 'Artikel & edukasi', 'Kenali pilihan sebelum menentukan gorden.', 'Panduan praktis memilih gorden, vitrase, blinds, dan rel sesuai fungsi dan karakter ruang.')}
-<div class="wrap main"><div class="grid g3">${articles.map(artCard).join('')}</div></div>
+<div class="wrap main"><div class="grid g3">${articles.map(artCard).join('')}</div>
+<div class="prose" style="margin-top:56px"><h2>Artikel per kecamatan</h2><p>Cara pasang, harga, gorden terdekat, dan cara konsultasi untuk setiap kecamatan di Banyuwangi.</p></div>
+<ul class="chips" style="margin-top:16px">${wilayahData.map((w) => `<li><a href="${wUrl(w)}">Gorden ${esc(w.nama)}</a></li>`).join('')}</ul></div>
 ${ctaBand('Butuh saran langsung?', 'Konsultasikan kebutuhan gorden Anda.', 'Kirim foto ruangan dan ukuran jendela melalui WhatsApp.', 'Halo ISHMA Gorden, saya sudah membaca artikel di website dan ingin konsultasi.')}`;
   layout({ url: '/artikel/', title: 'Artikel Tips Memilih Gorden | ISHMA Gorden Banyuwangi', desc: 'Artikel edukasi tentang cara memilih gorden, perbedaan blackout dan dimout, mengukur jendela, vitrase, blinds, dan perawatan gorden.', body, crumbs });
 }
