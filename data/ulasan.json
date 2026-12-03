@@ -1,0 +1,20 @@
+{
+  "_petunjuk": "Isi dari profil Google Maps Anda. Dipakai bila sinkron otomatis belum aktif (lihat PANDUAN-ULASAN-GOOGLE-MAPS.md). rating = angka bintang, jumlah = jumlah ulasan, diperbarui = tanggal Anda menyalin. Setiap ulasan: nama persis seperti di Maps, bintang 1-5, teks apa adanya (jangan diubah), waktu.",
+  "rating": 5.0,
+  "jumlah": 63,
+  "diperbarui": "2026-12-03",
+  "ulasan": [
+    {
+      "nama": "GordeneZilu Zilu",
+      "bintang": 5,
+      "teks": "Terima kasih Gorden Banyuwangi, untuk gorden pintu, gorden jendela dan gorden plafon untuk model minimalis harga terjangkau…",
+      "waktu": "sebulan lalu"
+    },
+    {
+      "nama": "Triyana Ulandari",
+      "bintang": 5,
+      "teks": "Gorden Murah yg ada di banyuwangi rekomen sekali untuk yg mau pasang gorden dan tanya2 dulu bisa, survey gratis kerumah…",
+      "waktu": "2 bulan lalu"
+    }
+  ]
+}
