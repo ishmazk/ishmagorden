@@ -1,0 +1,705 @@
+{
+ "_petunjuk": "Data halaman per kecamatan (/wilayah/). Ubah teks di sini lalu Commit changes. Jangan mengubah 'slug'. Isi hanya fakta yang benar-benar Anda terapkan (mis. pengiriman, pemasangan).",
+ "wilayah": [
+  {
+   "slug": "genteng",
+   "nama": "Genteng",
+   "zona": "Barat",
+   "ciri": "Genteng adalah lokasi showroom ISHMA Gorden di Desa Genteng Wetan. Pelanggan dari Genteng bisa datang langsung melihat sampel kain, katalog, dan hasil pemasangan.",
+   "kebutuhan": [
+    "Lihat langsung sampel kain vitrase dan blackout di showroom pada jam buka.",
+    "Bawa foto ruangan dan ukuran jendela agar tipe Standart, Premium, atau Deluxe lebih cepat ditentukan.",
+    "Untuk ruko dan kantor, tanyakan roller blinds atau vertical blinds yang rapi untuk bukaan lebar."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Di mana showroom ISHMA Gorden di Genteng?",
+     "j": "Showroom ISHMA Gorden berada di Jl. KH. Achmad Kholil Gg. Dahlia RT 004 RW 004, Dusun Cangaan, Desa Genteng Wetan, Kecamatan Genteng. Buka Senin-Sabtu 07.30-16.00 WIB dan Minggu 08.00-12.00 WIB."
+    }
+   ],
+   "tetangga": [
+    "Sempu",
+    "Glenmore",
+    "Gambiran",
+    "Cluring"
+   ]
+  },
+  {
+   "slug": "sempu",
+   "nama": "Sempu",
+   "zona": "Barat",
+   "ciri": "Sempu berada di wilayah barat Banyuwangi dengan permukiman desa dan lahan pertanian di sekitarnya.",
+   "kebutuhan": [
+    "Rumah dengan jendela menghadap lahan terbuka sering menerima cahaya siang yang kuat. Kombinasi vitrase dan gorden kain membantu mengatur cahaya.",
+    "Debu jalan dan sawah membuat bahan yang mudah dicuci lebih praktis.",
+    "Kirim ukuran jendela lewat WhatsApp agar kami bantu hitung kebutuhan kain dan rel."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Bisakah saya konsultasi gorden dari Sempu tanpa datang ke showroom?",
+     "j": "Bisa. Kirim foto ruangan dan ukuran lebar x tinggi jendela lewat WhatsApp. Kami bantu arahkan bahan dan tipe, lalu pengukuran dan pemasangan di Sempu gratis; jadwal dikonfirmasi lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Genteng",
+    "Glenmore",
+    "Kalibaru",
+    "Songgon"
+   ]
+  },
+  {
+   "slug": "glenmore",
+   "nama": "Glenmore",
+   "zona": "Barat",
+   "ciri": "Glenmore dikenal sebagai wilayah perkebunan dan pertanian di bagian barat Banyuwangi dengan udara yang cenderung sejuk.",
+   "kebutuhan": [
+    "Di rumah yang cenderung sejuk, gorden berlapis (vitrase di dalam, kain tebal di luar) memberi privasi tanpa menutup cahaya sepenuhnya.",
+    "Debu dan kelembapan membuat perawatan berkala penting; pilih bahan yang mudah dilepas dan dicuci.",
+    "Untuk rumah dinas atau mess, pertimbangkan model seragam dalam satu tipe agar rapi."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang cocok untuk rumah di Glenmore yang berudara sejuk?",
+     "j": "Kombinasi vitrase dan kain tebal tipe Standart atau Premium umumnya cukup. Vitrase menyaring cahaya siang, kain tebal menambah privasi dan menjaga ruangan di malam hari. Konsultasikan ukuran jendela lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Kalibaru",
+    "Sempu",
+    "Genteng",
+    "Songgon"
+   ]
+  },
+  {
+   "slug": "kalibaru",
+   "nama": "Kalibaru",
+   "zona": "Barat",
+   "ciri": "Kalibaru berada di lereng barat Banyuwangi dan dikenal dengan perkebunan kopi dan karet serta udara yang sejuk.",
+   "kebutuhan": [
+    "Di rumah berudara sejuk, kain tebal berlapis membantu privasi dan kenyamanan, terutama di kamar tidur.",
+    "Jalan berdebu mendorong pilihan bahan yang mudah dicuci dan warna yang tidak terlalu cepat tampak kotor.",
+    "Untuk homestay atau penginapan kecil, tipe Premium dengan vitrase menjaga kesan rapi dan hangat."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden melayani konsultasi untuk rumah dan homestay di Kalibaru?",
+     "j": "Ya, konsultasi dilayani lewat WhatsApp. Sampaikan jenis ruang, ukuran jendela, dan alamat di Kalibaru. Pengukuran dan pemasangan di Kalibaru gratis; jadwal dikonfirmasi lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Glenmore",
+    "Sempu",
+    "Songgon",
+    "Genteng"
+   ]
+  },
+  {
+   "slug": "songgon",
+   "nama": "Songgon",
+   "zona": "Barat",
+   "ciri": "Songgon berada di kaki Gunung Raung, wilayah pegunungan dan pertanian di sisi barat Banyuwangi.",
+   "kebutuhan": [
+    "Udara yang lebih sejuk membuat gorden berlapis nyaman untuk kamar dan ruang keluarga.",
+    "Rumah berjendela besar menghadap pemandangan dapat memakai vitrase agar tetap terang dan berprivasi.",
+    "Konsultasikan rel yang kuat untuk gorden berbahan tebal dan bentang jendela lebar."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Apakah rel gorden perlu disesuaikan untuk rumah berjendela lebar di Songgon?",
+     "j": "Ya. Untuk bentang lebar dan kain tebal, rel harus kuat dan penyangganya cukup. Kirim ukuran lebar jendela lewat WhatsApp agar kami bantu memilih rel yang sesuai."
+    }
+   ],
+   "tetangga": [
+    "Glenmore",
+    "Kalibaru",
+    "Singojuruh",
+    "Rogojampi"
+   ]
+  },
+  {
+   "slug": "singojuruh",
+   "nama": "Singojuruh",
+   "zona": "Tengah",
+   "ciri": "Singojuruh berada di bagian tengah Banyuwangi dengan permukiman dan lahan pertanian.",
+   "kebutuhan": [
+    "Rumah tinggal keluarga biasanya membutuhkan gorden ruang tamu, kamar, dan pintu dalam satu paket yang serasi.",
+    "Kombinasi vitrase dan gorden kain tipe Standart atau Premium cocok sebagai pilihan awal.",
+    "Kirim foto tiap ruangan agar kami bantu menyamakan warna dan model."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Bisa memesan gorden untuk seluruh ruangan sekaligus dari Singojuruh?",
+     "j": "Bisa. Kirim ukuran dan foto setiap ruangan lewat WhatsApp. Kami bantu menyusun pilihan satu paket dalam tipe yang sama agar tampak serasi, lalu konfirmasi harga dan jadwal."
+    }
+   ],
+   "tetangga": [
+    "Rogojampi",
+    "Kabat",
+    "Songgon",
+    "Glagah"
+   ]
+  },
+  {
+   "slug": "rogojampi",
+   "nama": "Rogojampi",
+   "zona": "Tengah",
+   "ciri": "Rogojampi adalah kawasan ramai di Banyuwangi bagian tengah dengan perumahan, ruko, dan pasar yang aktif.",
+   "kebutuhan": [
+    "Ruko dan kantor kecil sering memakai roller blinds atau vertical blinds karena rapi dan mudah dibersihkan.",
+    "Perumahan baru biasanya membutuhkan gorden dan vitrase untuk jendela standar; tipe Standart praktis untuk jumlah banyak.",
+    "Cahaya siang yang kuat di sisi barat rumah dapat diatur dengan blackout atau dimout."
+   ],
+   "produk": [
+    "gorden-custom",
+    "roller-blinds",
+    "vertical-blinds-vertical-sheer"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden melayani gorden dan blinds untuk ruko di Rogojampi?",
+     "j": "Ya. Roller blinds, zebra blinds, dan vertical blinds dapat dikonsultasikan untuk ruko dan kantor. Kirim ukuran jendela dan foto lewat WhatsApp, lalu harga dan jadwal dikonfirmasi. Pengukuran dan pemasangan di Rogojampi gratis."
+    }
+   ],
+   "tetangga": [
+    "Kabat",
+    "Singojuruh",
+    "Blimbingsari",
+    "Srono"
+   ]
+  },
+  {
+   "slug": "kabat",
+   "nama": "Kabat",
+   "zona": "Tengah",
+   "ciri": "Kabat adalah kecamatan di Banyuwangi bagian tengah-utara dengan campuran permukiman, perdagangan, dan lahan pertanian.",
+   "kebutuhan": [
+    "Rumah di tepi jalan raya sering membutuhkan privasi lebih; vitrase dan gorden berlapis membantu tanpa menutup cahaya.",
+    "Debu jalan membuat bahan yang mudah dicuci dan rel yang mudah dibongkar lebih praktis.",
+    "Untuk usaha kecil seperti salon atau klinik, roller blinds memberi tampilan bersih."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang cocok untuk rumah di tepi jalan raya di Kabat?",
+     "j": "Kombinasi vitrase dan gorden kain tebal memberi privasi dan mengurangi silau. Pilih bahan yang mudah dicuci karena debu jalan. Kirim foto rumah lewat WhatsApp untuk saran yang lebih tepat."
+    }
+   ],
+   "tetangga": [
+    "Rogojampi",
+    "Singojuruh",
+    "Blimbingsari",
+    "Glagah"
+   ]
+  },
+  {
+   "slug": "srono",
+   "nama": "Srono",
+   "zona": "Tengah",
+   "ciri": "Srono berada di Banyuwangi bagian selatan-tengah dan dikenal sebagai kawasan permukiman dan perdagangan yang dilalui jalur utama.",
+   "kebutuhan": [
+    "Rumah keluarga di Srono biasanya membutuhkan gorden untuk ruang tamu dan beberapa kamar sekaligus.",
+    "Tipe Standart dan Premium memberi pilihan sesuai anggaran; Deluxe untuk ruang utama yang ingin tampil mewah.",
+    "Untuk toko, tanyakan vertical blinds dan roller blinds."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "vertical-blinds-vertical-sheer"
+   ],
+   "faq": [
+    {
+     "t": "Bagaimana memilih tipe gorden antara Standart, Premium, dan Deluxe untuk rumah di Srono?",
+     "j": "Standart cocok untuk kebutuhan sehari-hari, Premium menambah kualitas bahan dan tampilan, Deluxe untuk ruang utama yang ingin lebih mewah. Harga fullset per meter tampil di halaman ini; konfirmasi akhir lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Cluring",
+    "Rogojampi",
+    "Muncar",
+    "Tegalsari"
+   ]
+  },
+  {
+   "slug": "cluring",
+   "nama": "Cluring",
+   "zona": "Selatan",
+   "ciri": "Cluring berada di Banyuwangi bagian selatan-tengah dan terdiri atas permukiman desa dan lahan pertanian.",
+   "kebutuhan": [
+    "Rumah dengan jendela terbuka ke halaman luas sering menerima sinar siang yang panas; blackout atau dimout membantu mengurangi silau.",
+    "Bahan yang mudah dicuci cocok untuk rumah berdebu.",
+    "Kirim foto dan ukuran jendela untuk hitungan kebutuhan kain dan rel."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Berapa lama pengerjaan gorden custom untuk rumah di Cluring?",
+     "j": "Lama pengerjaan bergantung pada jumlah jendela, jenis kain, dan antrean. Kami konfirmasi estimasi lewat WhatsApp setelah ukuran dan pilihan tipe jelas. Tidak ada janji waktu yang dikunci sebelum itu."
+    }
+   ],
+   "tetangga": [
+    "Genteng",
+    "Gambiran",
+    "Srono",
+    "Tegalsari"
+   ]
+  },
+  {
+   "slug": "gambiran",
+   "nama": "Gambiran",
+   "zona": "Selatan",
+   "ciri": "Gambiran adalah kecamatan di selatan Banyuwangi dengan permukiman desa dan pertanian.",
+   "kebutuhan": [
+    "Rumah sederhana hingga menengah dapat memulai dari tipe Standart untuk gorden dan vitrase.",
+    "Jendela tinggi dan pintu kaca membutuhkan ukuran yang akurat; kirim foto dan ukuran lewat WhatsApp.",
+    "Rel dan aksesori yang kuat membuat gorden awet dipakai."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Berapa kisaran harga gorden custom untuk rumah di Gambiran?",
+     "j": "Harga gorden custom fullset per meter, mulai dari: {{harga_custom}}. Custom Box adalah biaya tambahan per meter. Harga akhir menyesuaikan kain, ukuran, dan model, dan dikonfirmasi lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Genteng",
+    "Cluring",
+    "Tegalsari",
+    "Siliragung"
+   ]
+  },
+  {
+   "slug": "tegalsari",
+   "nama": "Tegalsari",
+   "zona": "Selatan",
+   "ciri": "Tegalsari berada di bagian selatan-timur Banyuwangi dengan permukiman desa dan lahan pertanian.",
+   "kebutuhan": [
+    "Jendela yang menghadap timur menerima cahaya pagi kuat; vitrase membuat ruang tetap terang tanpa silau berlebih.",
+    "Gorden tebal untuk kamar membantu tidur lebih nyenyak di pagi hari.",
+    "Pilih bahan yang tidak mudah kusut agar tampilan tetap rapi."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Apakah cukup memakai vitrase saja untuk jendela di Tegalsari?",
+     "j": "Vitrase menyaring cahaya dan memberi privasi di siang hari, tetapi tidak menutup cahaya sepenuhnya. Untuk kamar tidur, tambahkan gorden kain tebal atau blackout."
+    }
+   ],
+   "tetangga": [
+    "Srono",
+    "Muncar",
+    "Cluring",
+    "Gambiran"
+   ]
+  },
+  {
+   "slug": "muncar",
+   "nama": "Muncar",
+   "zona": "Selatan",
+   "ciri": "Muncar adalah kawasan pesisir dengan pelabuhan perikanan dan banyak usaha pengolahan ikan, dengan permukiman padat di sekitarnya.",
+   "kebutuhan": [
+    "Udara pesisir cenderung lembap dan berangin; pilih rel dan aksesori yang tahan karat dan bahan yang cepat kering saat dicuci.",
+    "Pekerja shift sering butuh tidur di siang hari; blackout membantu menggelapkan kamar.",
+    "Untuk usaha dan kantor, roller blinds mudah dirawat dan tidak menumpuk debu."
+   ],
+   "produk": [
+    "gorden-custom",
+    "roller-blinds",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang tahan untuk rumah dekat pantai di Muncar?",
+     "j": "Pilih bahan yang mudah dicuci dan cepat kering, serta rel dan aksesori yang tahan karat. Untuk kamar yang perlu gelap, gunakan blackout. Kirim foto rumah lewat WhatsApp untuk saran yang lebih tepat."
+    }
+   ],
+   "tetangga": [
+    "Tegalsari",
+    "Srono",
+    "Blimbingsari",
+    "Purwoharjo"
+   ]
+  },
+  {
+   "slug": "blimbingsari",
+   "nama": "Blimbingsari",
+   "zona": "Tengah",
+   "ciri": "Blimbingsari berada di bagian timur Banyuwangi dekat Rogojampi dengan campuran permukiman dan pertanian.",
+   "kebutuhan": [
+    "Perumahan baru dan rumah keluarga membutuhkan gorden yang serasi di beberapa ruangan.",
+    "Jendela timur menerima sinar pagi; vitrase membantu menyaringnya.",
+    "Tipe Standart memberi hasil rapi untuk anggaran terbatas."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Bisakah saya menyamakan model gorden untuk beberapa ruangan di Blimbingsari?",
+     "j": "Bisa. Pilih satu tipe dan satu keluarga warna agar tampak serasi. Kirim foto setiap ruangan lewat WhatsApp, kami bantu merapikan pilihannya."
+    }
+   ],
+   "tetangga": [
+    "Rogojampi",
+    "Kabat",
+    "Muncar",
+    "Srono"
+   ]
+  },
+  {
+   "slug": "siliragung",
+   "nama": "Siliragung",
+   "zona": "Selatan",
+   "ciri": "Siliragung berada di bagian selatan Banyuwangi dengan permukiman desa dan perkebunan.",
+   "kebutuhan": [
+    "Rumah dengan jendela besar membutuhkan rel yang kuat dan ukuran yang tepat.",
+    "Untuk ruang tamu, kombinasi vitrase dan gorden kain tebal memberi tampilan lengkap.",
+    "Konsultasi lewat WhatsApp menghemat waktu perjalanan ke showroom."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Apakah saya harus datang ke showroom untuk memesan gorden dari Siliragung?",
+     "j": "Tidak harus. Anda bisa konsultasi lewat WhatsApp dengan foto dan ukuran jendela. Anda juga boleh datang melihat sampel kain di showroom Genteng pada jam buka."
+    }
+   ],
+   "tetangga": [
+    "Bangorejo",
+    "Pesanggaran",
+    "Gambiran",
+    "Genteng"
+   ]
+  },
+  {
+   "slug": "bangorejo",
+   "nama": "Bangorejo",
+   "zona": "Selatan",
+   "ciri": "Bangorejo berada di bagian selatan Banyuwangi dengan permukiman dan lahan pertanian serta perkebunan.",
+   "kebutuhan": [
+    "Rumah dengan pintu dan jendela lebar membutuhkan perhitungan kebutuhan kain yang tepat.",
+    "Untuk dapur atau ruang belakang, roller blinds mudah dibersihkan.",
+    "Pilih warna yang tidak mudah tampak kotor."
+   ],
+   "produk": [
+    "gorden-custom",
+    "roller-blinds",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Bagaimana menghitung kebutuhan kain gorden untuk jendela lebar di Bangorejo?",
+     "j": "Kebutuhan kain bergantung pada lebar jendela, tinggi, dan model lipatan. Kirim ukuran lebar x tinggi lewat WhatsApp dan kami hitungkan sesuai tipe yang Anda pilih."
+    }
+   ],
+   "tetangga": [
+    "Siliragung",
+    "Pesanggaran",
+    "Purwoharjo",
+    "Gambiran"
+   ]
+  },
+  {
+   "slug": "purwoharjo",
+   "nama": "Purwoharjo",
+   "zona": "Selatan",
+   "ciri": "Purwoharjo berada di Banyuwangi selatan dengan wilayah pesisir dan pertanian.",
+   "kebutuhan": [
+    "Udara dekat pantai cenderung lembap dan berangin; pilih bahan mudah dicuci dan rel tahan karat.",
+    "Untuk rumah singgah atau penginapan kecil, vitrase dan blackout memberi kenyamanan tamu.",
+    "Kirim foto ruangan untuk saran bahan."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Apakah gorden di rumah dekat pantai Purwoharjo cepat rusak?",
+     "j": "Kelembapan dan angin dapat mempercepat kerusakan bila bahan dan aksesori kurang cocok. Pilih rel dan aksesori tahan karat, dan cuci gorden secara berkala sesuai petunjuk perawatan."
+    }
+   ],
+   "tetangga": [
+    "Tegaldlimo",
+    "Bangorejo",
+    "Muncar",
+    "Pesanggaran"
+   ]
+  },
+  {
+   "slug": "tegaldlimo",
+   "nama": "Tegaldlimo",
+   "zona": "Selatan",
+   "ciri": "Tegaldlimo adalah wilayah selatan Banyuwangi yang mencakup kawasan Alas Purwo dan area wisata alam, dengan banyak penginapan.",
+   "kebutuhan": [
+    "Villa, homestay, dan penginapan membutuhkan kombinasi vitrase dan blackout agar tamu nyaman.",
+    "Model seragam di semua kamar membuat tampilan rapi dan mudah diganti.",
+    "Untuk villa, tanyakan gorden motorized sebagai pilihan kenyamanan."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "motorized-somfy"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden bisa melayani gorden untuk villa atau penginapan di Tegaldlimo?",
+     "j": "Bisa dikonsultasikan. Sampaikan jumlah kamar, ukuran jendela, dan anggaran lewat WhatsApp. Kami bantu menyusun pilihan seragam dengan tipe yang sesuai. Pengukuran dan pemasangan di Tegaldlimo gratis; jadwal dikonfirmasi per lokasi."
+    }
+   ],
+   "tetangga": [
+    "Purwoharjo",
+    "Pesanggaran",
+    "Bangorejo",
+    "Muncar"
+   ]
+  },
+  {
+   "slug": "pesanggaran",
+   "nama": "Pesanggaran",
+   "zona": "Selatan",
+   "ciri": "Pesanggaran berada di ujung barat daya Banyuwangi dan dikenal dengan wisata pantai seperti Pulau Merah.",
+   "kebutuhan": [
+    "Homestay dan penginapan di sekitar pantai membutuhkan gorden yang tahan lembap.",
+    "Kombinasi vitrase dan blackout memberi privasi di siang hari dan gelap untuk tidur.",
+    "Rel dan aksesori tahan karat lebih awet di dekat laut."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden melayani homestay di sekitar wisata pantai Pesanggaran?",
+     "j": "Konsultasi untuk homestay dilayani lewat WhatsApp. Sampaikan jumlah kamar, ukuran jendela, dan anggaran. Pengukuran dan pemasangan di Pesanggaran gratis; jadwal dikonfirmasi lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Siliragung",
+    "Bangorejo",
+    "Tegaldlimo",
+    "Purwoharjo"
+   ]
+  },
+  {
+   "slug": "glagah",
+   "nama": "Glagah",
+   "zona": "Utara",
+   "ciri": "Glagah berada di Banyuwangi bagian barat laut dan dikenal dengan desa adat Osing seperti Kemiren serta wisata budaya.",
+   "kebutuhan": [
+    "Rumah dan homestay bergaya tradisional cocok dengan warna hangat dan bahan alami; tanyakan pilihan warna di tipe Premium.",
+    "Vitrase halus menyaring cahaya tanpa menutup tampilan jendela ukir atau kayu.",
+    "Untuk homestay, siapkan model seragam di tiap kamar."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "rel-gorden"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang serasi untuk rumah atau homestay bergaya tradisional di Glagah?",
+     "j": "Warna netral hangat seperti krem, cokelat, dan abu-abu muda biasanya serasi. Vitrase membuat jendela kayu tetap terlihat. Kirim foto rumah lewat WhatsApp agar kami bantu mencocokkan."
+    }
+   ],
+   "tetangga": [
+    "Licin",
+    "Giri",
+    "Kabat",
+    "Banyuwangi"
+   ]
+  },
+  {
+   "slug": "licin",
+   "nama": "Licin",
+   "zona": "Utara",
+   "ciri": "Licin berada di kaki Gunung Ijen dengan udara sejuk dan banyak homestay serta penginapan untuk wisatawan.",
+   "kebutuhan": [
+    "Udara yang sejuk membuat gorden berlapis nyaman untuk kamar.",
+    "Penginapan membutuhkan blackout agar tamu bisa tidur lagi setelah pendakian dini hari.",
+    "Pilih bahan yang mudah dicuci karena kelembapan dan kabut."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "motorized-somfy"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang cocok untuk homestay di Licin dekat Ijen?",
+     "j": "Kombinasi vitrase dan blackout paling praktis: vitrase untuk cahaya siang, blackout untuk tamu yang tidur siang setelah pendakian. Pilih bahan yang mudah dicuci."
+    }
+   ],
+   "tetangga": [
+    "Glagah",
+    "Giri",
+    "Songgon",
+    "Banyuwangi"
+   ]
+  },
+  {
+   "slug": "giri",
+   "nama": "Giri",
+   "zona": "Utara",
+   "ciri": "Giri berada di dekat pusat kota Banyuwangi dengan perumahan, hotel, dan area usaha.",
+   "kebutuhan": [
+    "Perumahan di dekat kota membutuhkan gorden yang rapi dan serasi di beberapa ruangan.",
+    "Kantor kecil dan toko dapat memakai roller blinds atau zebra blinds.",
+    "Hotel dan penginapan membutuhkan blackout dengan model seragam."
+   ],
+   "produk": [
+    "gorden-custom",
+    "zebra-venus-ares-blinds",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden melayani kantor dan hotel kecil di Giri?",
+     "j": "Ya, konsultasikan lewat WhatsApp. Sampaikan jumlah jendela, ukuran, dan kebutuhan fungsi (blackout, dimout, atau vitrase). Kami bantu menyusun pilihan seragam dan konfirmasi harga serta jadwal."
+    }
+   ],
+   "tetangga": [
+    "Banyuwangi",
+    "Glagah",
+    "Licin",
+    "Kalipuro"
+   ]
+  },
+  {
+   "slug": "banyuwangi",
+   "nama": "Banyuwangi",
+   "zona": "Utara",
+   "ciri": "Banyuwangi adalah kecamatan pusat kota dengan perkantoran, hotel, kafe, perumahan, dan ruko.",
+   "kebutuhan": [
+    "Kantor dan ruko biasanya memakai roller blinds, zebra blinds, atau vertical blinds yang rapi.",
+    "Hotel dan penginapan membutuhkan blackout dan vitrase seragam.",
+    "Rumah tinggal di kota sering memilih tipe Premium atau Deluxe untuk ruang tamu dan kamar utama."
+   ],
+   "produk": [
+    "gorden-custom",
+    "zebra-venus-ares-blinds",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Apakah saya bisa berkonsultasi gorden untuk kantor atau ruko di Banyuwangi kota?",
+     "j": "Bisa. Kirim ukuran jendela dan foto ruangan lewat WhatsApp. Kami bantu memilih antara blinds dan gorden, lalu harga dan jadwal dikonfirmasi. Pengukuran dan pemasangan di Banyuwangi kota gratis."
+    }
+   ],
+   "tetangga": [
+    "Giri",
+    "Glagah",
+    "Kalipuro",
+    "Rogojampi"
+   ]
+  },
+  {
+   "slug": "kalipuro",
+   "nama": "Kalipuro",
+   "zona": "Utara",
+   "ciri": "Kalipuro berada di utara Banyuwangi dan mencakup kawasan pelabuhan Ketapang serta permukiman di sekitarnya.",
+   "kebutuhan": [
+    "Rumah di dekat pelabuhan sering menerima udara lembap dan debu; pilih bahan mudah dicuci.",
+    "Penginapan dan usaha kecil membutuhkan blackout dan roller blinds.",
+    "Pekerja pelayaran sering tidur di siang hari; blackout membantu menggelapkan kamar."
+   ],
+   "produk": [
+    "gorden-custom",
+    "roller-blinds",
+    "vitrase-ishma"
+   ],
+   "faq": [
+    {
+     "t": "Gorden apa yang cocok untuk rumah dan penginapan dekat pelabuhan di Kalipuro?",
+     "j": "Blackout untuk kamar, vitrase untuk ruang tamu, dan bahan yang mudah dicuci karena debu dan kelembapan. Kirim foto lewat WhatsApp untuk saran yang lebih tepat."
+    }
+   ],
+   "tetangga": [
+    "Banyuwangi",
+    "Giri",
+    "Wongsorejo",
+    "Glagah"
+   ]
+  },
+  {
+   "slug": "wongsorejo",
+   "nama": "Wongsorejo",
+   "zona": "Utara",
+   "ciri": "Wongsorejo berada di ujung utara Banyuwangi dengan wilayah pesisir dan kawasan Taman Nasional Baluran.",
+   "kebutuhan": [
+    "Cuaca panas dan udara pantai membuat blackout dan bahan mudah dicuci praktis.",
+    "Penginapan dan restoran di sekitar wisata membutuhkan vitrase dan blackout seragam.",
+    "Rel dan aksesori tahan karat lebih awet."
+   ],
+   "produk": [
+    "gorden-custom",
+    "vitrase-ishma",
+    "roller-blinds"
+   ],
+   "faq": [
+    {
+     "t": "Apakah ISHMA Gorden bisa melayani konsultasi untuk Wongsorejo yang jauh dari Genteng?",
+     "j": "Bisa lewat WhatsApp: kirim foto dan ukuran jendela. Pengukuran, pengiriman, dan pemasangan di Wongsorejo gratis; karena jaraknya jauh, jadwal dikonfirmasi dulu lewat WhatsApp."
+    }
+   ],
+   "tetangga": [
+    "Kalipuro",
+    "Giri",
+    "Banyuwangi",
+    "Glagah"
+   ]
+  }
+ ]
+}

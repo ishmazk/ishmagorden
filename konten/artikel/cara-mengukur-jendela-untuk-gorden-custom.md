@@ -25,4 +25,4 @@ Meteran (lebih baik meteran baja) dan alat tulis. Jika memungkinkan, minta seseo
 - Lokasi pemasangan.
 - Model dan warna yang diinginkan, atau foto contoh dari [galeri](/galeri/).
 
-Admin akan membantu memeriksa apakah ukuran sudah masuk akal sebelum Anda memesan. Pengukuran langsung di lokasi dikonfirmasi per wilayah.
+Admin akan membantu memeriksa apakah ukuran sudah masuk akal sebelum Anda memesan. Pengukuran langsung di lokasi gratis untuk seluruh Banyuwangi dan sekitarnya; jadwal dikonfirmasi lewat WhatsApp.

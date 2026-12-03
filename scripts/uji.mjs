@@ -53,12 +53,39 @@ for (const x of tg.tipe) t(`harga custom ${x.slug} sesuai permintaan pemilik`, x
 t('custom box 250.000-850.000', tg.custom_box.harga_min === 250000 && tg.custom_box.harga_maks === 850000);
 const kisaran = JSON.parse(fs.readFileSync('data/produk.json', 'utf8')).produk.flatMap((p) => (p.harga_kisaran || []).map((r) => r.harga)).join(' ');
 const hargaKisaran = new Set((kisaran.match(/Rp\.? ?[\d.]+/g) || []).map((x) => x.replace(/\.$/, '')));
+// halaman per kecamatan: lengkap, unik, dan tertaut
+{
+  const wd = JSON.parse(fs.readFileSync('data/wilayah.json', 'utf8')).wilayah; const site0 = JSON.parse(fs.readFileSync('data/site.json', 'utf8'));
+  t('wilayah.json memuat semua kecamatan di site.json', site0.wilayah.every((n) => wd.some((w) => w.nama === n)) && wd.length === site0.wilayah.length);
+  const ts = new Set(), ds = new Set(), cs = new Set();
+  for (const w of wd) {
+    const f = path.join(DIST, 'wilayah', 'gorden-' + w.slug, 'index.html'); t(`halaman wilayah ${w.nama} ada`, fs.existsSync(f)); if (!fs.existsSync(f)) continue;
+    const h = fs.readFileSync(f, 'utf8');
+    ts.add((h.match(/<title>([^<]*)/) || [])[1]); ds.add((h.match(/name="description" content="([^"]*)/) || [])[1]); cs.add((h.match(/<h2>Kebutuhan gorden[\s\S]*?<\/ul>/) || [''])[0]);
+    t(`${w.nama}: ada FAQPage dan Service`, h.includes('"FAQPage"') && h.includes('"Service"'));
+    t(`${w.nama}: nama kecamatan di H1`, new RegExp('<h1>Gorden ' + w.nama + ',').test(h));
+    t(`${w.nama}: WhatsApp menyebut kecamatan`, decodeURIComponent((h.match(/wa\.me\/[^"]*/) || [''])[0]).includes(w.nama) || h.includes(encodeURIComponent('Kecamatan ' + w.nama)));
+    t(`${w.nama}: tertaut dari /wilayah/`, fs.readFileSync(path.join(DIST, 'wilayah', 'index.html'), 'utf8').includes(`/wilayah/gorden-${w.slug}/`));
+    t(`${w.nama}: tidak ada placeholder`, !h.includes('{{'));
+  }
+  t('judul halaman wilayah unik', ts.size === wd.length); t('deskripsi halaman wilayah unik', ds.size === wd.length); t('isi kebutuhan per wilayah unik', cs.size === wd.length);
+  t('sitemap memuat /wilayah/', fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8').includes(BASE + '/wilayah/gorden-genteng/'));
+}
+// ulasan Google Maps: tidak boleh palsu / schema rating tidak dipasang
+{
+  const ul = JSON.parse(fs.readFileSync('data/ulasan.json', 'utf8')); const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+  const ada = typeof ul.rating === 'number';
+  t('ulasan valid bila diisi', !ada || (ul.rating >= 1 && ul.rating <= 5 && Number.isInteger(ul.jumlah) && ul.jumlah > 0 && (ul.ulasan || []).every((x) => x.nama && x.teks && x.bintang >= 1 && x.bintang <= 5)));
+  t('bagian ulasan hanya tampil bila ada data', ada === home.includes('Kata pelanggan di Google Maps') || process.env.GOOGLE_PLACES_API_KEY);
+  const semua = htmls.map((f) => fs.readFileSync(f, 'utf8')).join('\n');
+  t('tidak memasang AggregateRating/Review di schema', !semua.includes('AggregateRating') && !semua.includes('"Review"'));
+}
 // 3. harga yang tampil harus ada di sumber asli
 for (const [u, p] of hargaTerlihat) { const ok1 = asliHarga.has(p) || hargaCustom.has(p.replace(/\.$/, '')) || hargaKisaran.has(p.replace(/\.$/, '')) || biayaAsli.some((b) => b.startsWith(p)) || asli.terms.some((x) => x.includes(p)); t(`harga ${p} di ${u} ada di sumber asli`, ok1); }
 const all = htmls.map((f) => fs.readFileSync(f, 'utf8')).join('\n');
 t('harga yang ditandai perlu-cek tidak tampil', !all.includes('14.000.000'));
 t('tarif Bodetabek tidak tampil', !/Bodetabek/.test(all));
-t('tidak ada klaim showroom/toko fisik', !/(kunjungi|datang ke) (showroom|toko)/i.test(all));
+t('klaim showroom hanya jika alamat ditampilkan', JSON.parse(fs.readFileSync('data/site.json', 'utf8')).tampilkanAlamat === true || !/(kunjungi|datang ke) (showroom|toko)/i.test(all));
 const siteJ = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/site.json'), 'utf8'));
 const kontakH = fs.readFileSync(path.join(DIST, 'kontak/index.html'), 'utf8'), homeH = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
 if (siteJ.tampilkanAlamat) { t('alamat tampil di Kontak', kontakH.includes('Genteng Wetan')); t('alamat tampil di footer', homeH.includes('Genteng Wetan')); t('tautan Google Maps ada', kontakH.includes(siteJ.gmapsUrl)); t('schema memuat PostalAddress', homeH.includes('PostalAddress')); }

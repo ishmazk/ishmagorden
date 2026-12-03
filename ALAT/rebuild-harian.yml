@@ -1,0 +1,19 @@
+name: Perbarui website tiap hari
+
+# Memicu Netlify membangun ulang website setiap hari agar rating dan ulasan Google Maps ikut diperbarui.
+# Butuh secret NETLIFY_BUILD_HOOK (alamat Build hook dari Netlify). Lihat PANDUAN-ULASAN-GOOGLE-MAPS.md.
+on:
+  schedule:
+    - cron: "0 20 * * *"   # 20.00 UTC = 03.00 WIB
+  workflow_dispatch:
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Panggil Netlify build hook
+        env:
+          HOOK: ${{ secrets.NETLIFY_BUILD_HOOK }}
+        run: |
+          if [ -z "$HOOK" ]; then echo "NETLIFY_BUILD_HOOK belum diisi"; exit 1; fi
+          curl -fsS -X POST -d '{}' "$HOOK"
