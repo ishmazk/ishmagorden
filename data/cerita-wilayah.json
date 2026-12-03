@@ -1,0 +1,155 @@
+{
+ "_petunjuk": "Cerita tiap kecamatan. Ilustrasi, bukan kisah pelanggan nyata. Kolom: judul, adegan, perantau, pendatang.",
+ "cerita": {
+  "genteng": {
+   "judul": "Dari Genteng, melihat kain langsung lalu pulang membawa jawaban",
+   "adegan": "Sore itu Anda lewat Dusun Cangaan dan baru sadar bahwa rumah baru Anda belum punya satu pun gorden. Alih-alih memesan dari foto saja, Anda mampir ke showroom ISHMA Gorden di Desa Genteng Wetan, meraba kain vitrase dan blackout satu per satu, lalu membawa pulang gambaran jelas tentang tipe yang cocok.",
+   "perantau": "Warga Genteng yang merantau bisa meminta keluarga di rumah mampir ke showroom, memotret sampel kain, lalu mengirimkannya lewat WhatsApp. Anda ikut memilih dari jauh tanpa harus pulang dulu.",
+   "pendatang": "Kalau Anda berencana pindah ke Genteng, showroom kami bisa jadi tempat pertama untuk melihat contoh gorden sebelum rumah selesai ditata."
+  },
+  "sempu": {
+   "judul": "Rumah di Sempu, pagi yang terang, dan gorden yang pas",
+   "adegan": "Pagi di Sempu biasanya dimulai dengan cahaya yang masuk deras lewat jendela depan, sementara kebun dan sawah terlihat dari ruang tengah. Anda ingin cahaya itu tetap terasa, tetapi kamar tidur tetap teduh saat siang. Dua tujuan itu bisa dijawab dengan memadukan vitrase untuk siang dan gorden dimout atau blackout untuk kamar.",
+   "perantau": "Perantau asal Sempu yang ingin menyenangkan orang tua di kampung cukup mengirim ukuran jendela lewat WhatsApp. Kami bantu menentukan tipenya, dan jadwal pemasangan disepakati bersama keluarga di rumah.",
+   "pendatang": "Calon warga baru Sempu bisa mulai dari foto ruangan dan ukuran jendela. Dari situ kami bantu menyusun pilihan yang sesuai suasana rumah desa yang terbuka."
+  },
+  "glenmore": {
+   "judul": "Udara sejuk Glenmore dan gorden yang menemani",
+   "adegan": "Di Glenmore, udara sejuk membuat rumah terasa nyaman, tetapi kabut tipis pagi hari kadang membuat ruangan redup. Banyak orang di sini lebih suka gorden yang hangat dipandang, namun tetap membiarkan cahaya masuk saat matahari muncul. Kombinasi vitrase tipis dan gorden berbahan lebih tebal biasanya terasa pas.",
+   "perantau": "Warga Glenmore di perantauan bisa merencanakan gorden rumah orang tua dari jauh. Kirim foto ruangan lewat WhatsApp, lalu kami bantu hitung kebutuhan kain dan modelnya.",
+   "pendatang": "Bagi yang ingin menetap di wilayah perkebunan Glenmore, tanyakan dulu kebutuhan privasi dan cahaya tiap ruang. Konsultasi kami gratis dan bisa dilakukan sebelum rumah ditempati."
+  },
+  "kalibaru": {
+   "judul": "Lereng Kalibaru: gorden untuk rumah yang dekat kebun kopi",
+   "adegan": "Rumah di lereng Kalibaru sering menghadap kebun kopi dan karet, dengan angin dan udara dingin yang masuk lewat jendela. Gorden di sini tidak hanya soal tampilan, tetapi juga rasa hangat dan privasi saat sore turun lebih cepat. Pilihan kain yang agak tebal dengan lapisan vitrase biasanya membuat ruang tamu terasa lebih teduh.",
+   "perantau": "Kalau Anda orang Kalibaru yang bekerja di luar kota, kirimkan ukuran jendela rumah lewat WhatsApp. Kami bantu menyusun pilihannya sehingga keluarga tinggal menyetujui.",
+   "pendatang": "Pendatang yang tertarik tinggal di lereng Kalibaru bisa bertanya dulu tentang kain yang cocok untuk udara sejuk dan jendela yang sering dibuka."
+  },
+  "songgon": {
+   "judul": "Kaki Gunung Raung, jendela besar, dan gorden yang menenangkan",
+   "adegan": "Dari Songgon, Gunung Raung terlihat sebagai latar yang tenang. Banyak orang ingin pemandangan itu tetap terlihat, jadi jendela dibuat besar. Masalahnya, cahaya siang dan dingin malam hari sama-sama perlu diatur. Vitrase membantu menjaga pemandangan, sedangkan gorden tebal menutup saat malam.",
+   "perantau": "Perantau asal Songgon bisa mengurus gorden rumah keluarga dari jauh. Cukup kirim foto jendela dan perkiraan ukuran, lalu kami bantu merinci pilihannya lewat WhatsApp.",
+   "pendatang": "Bagi calon penghuni baru di kaki Raung, siapkan foto jendela dan arah matahari. Dari situ kami bantu memilih bahan yang pas."
+  },
+  "singojuruh": {
+   "judul": "Rumah di Singojuruh yang ingin tampil rapi tanpa ribet",
+   "adegan": "Singojuruh berada di tengah Banyuwangi, tidak terlalu jauh dari mana-mana. Orang yang menata rumah di sini biasanya ingin hasil rapi dan praktis: ukuran pas, pemasangan cepat, dan tidak ribet bolak-balik. Dengan mengirim ukuran dan foto lewat WhatsApp, banyak urusan awal bisa selesai tanpa keluar rumah.",
+   "perantau": "Warga Singojuruh yang sedang merantau cukup minta keluarga memotret ruangan. Pilihan dan harga dibahas lewat WhatsApp, lalu pengukuran serta pemasangan diatur dengan keluarga di rumah.",
+   "pendatang": "Orang luar Banyuwangi yang akan pindah ke Singojuruh bisa mulai dari denah ruangan. Kami bantu menaksir kebutuhan sebelum Anda tiba."
+  },
+  "rogojampi": {
+   "judul": "Rogojampi yang ramai: rumah, ruko, dan gorden yang bekerja keras",
+   "adegan": "Di Rogojampi, rumah dan ruko berdampingan, pasar ramai dari pagi, dan jendela hampir selalu menghadap kesibukan. Karena itu gorden di sini bekerja keras: menjaga privasi, meredam silau, dan tetap rapi dilihat tamu. Untuk ruko dan kantor kecil, roller blinds sering menjadi pilihan yang bersih dan mudah dirawat.",
+   "perantau": "Perantau Rogojampi yang membuka usaha di luar kota biasanya sudah mengenal selera rumah sendiri. Kirim ukuran rumah lewat WhatsApp dan kami bantu menyusun penawarannya.",
+   "pendatang": "Kalau Anda berencana membuka ruko atau tinggal di Rogojampi, kami bisa membantu memilih gorden dan blinds untuk rumah maupun tempat usaha."
+  },
+  "kabat": {
+   "judul": "Kabat: antara permukiman, jalan raya, dan sawah",
+   "adegan": "Kabat punya campuran permukiman, usaha, dan lahan pertanian. Rumah yang menghadap jalan butuh privasi lebih, sedangkan rumah yang menghadap sawah ingin cahaya dan pemandangan. Itu sebabnya satu rumah bisa memakai dua pendekatan: gorden tebal di sisi jalan dan vitrase di sisi yang terbuka.",
+   "perantau": "Warga Kabat di perantauan bisa menyiapkan gorden untuk rumah sebelum pulang. Kirim ukuran dan foto lewat WhatsApp, lalu kami bantu memilih tipe Standart, Premium, atau Deluxe.",
+   "pendatang": "Pendatang yang akan tinggal di Kabat bisa bertanya dulu soal gorden untuk sisi jalan dan sisi taman. Konsultasi gratis dan bisa dari mana saja."
+  },
+  "srono": {
+   "judul": "Srono, jalur utama, dan rumah yang selalu ada tamu",
+   "adegan": "Srono dilalui jalur utama, jadi rumah dan usaha di sini sering kedatangan tamu. Ruang tamu perlu tampak rapi, tetapi tetap nyaman untuk keluarga sehari-hari. Gorden dengan warna netral dan vitrase halus biasanya menjadi titik awal yang aman, lalu dikembangkan sesuai selera.",
+   "perantau": "Perantau Srono yang pulang saat lebaran biasanya ingin rumah sudah rapi. Hubungi kami beberapa waktu sebelumnya agar ukuran dan pilihan sudah beres sebelum Anda tiba.",
+   "pendatang": "Orang luar Banyuwangi yang akan tinggal di Srono dapat mengirim denah rumah. Kami bantu menaksir kebutuhan kain per ruang."
+  },
+  "cluring": {
+   "judul": "Cluring: rumah desa yang ingin terasa lebih hidup",
+   "adegan": "Rumah di Cluring umumnya lapang, dengan halaman dan jendela yang sering dibuka. Gorden bisa mengubah suasananya: kain berwarna lembut membuat ruang tamu terasa hangat, sementara vitrase menyaring cahaya siang. Hal sederhana ini sering membuat rumah terasa lebih hidup tanpa renovasi besar.",
+   "perantau": "Perantau asal Cluring bisa menata gorden rumah orang tua dari jauh. Sampaikan ukuran jendela, lalu kami bantu memilih dan menjadwalkan pemasangan.",
+   "pendatang": "Calon penghuni baru Cluring bisa mulai dengan foto ruangan. Kami bantu menyesuaikan pilihan dengan rumah desa yang terbuka."
+  },
+  "gambiran": {
+   "judul": "Gambiran dan rumah yang disiapkan sebelum hari besar",
+   "adegan": "Di Gambiran, rumah sering disiapkan jauh hari sebelum acara keluarga atau lebaran. Gorden menjadi salah satu yang diganti karena hasilnya terasa langsung. Kalau ukuran dan pilihan sudah beres lebih awal, pemasangan tidak perlu terburu-buru.",
+   "perantau": "Warga Gambiran di perantauan bisa mengurus semuanya lewat WhatsApp: kirim ukuran, pilih tipe, lalu atur jadwal dengan keluarga yang menjaga rumah.",
+   "pendatang": "Pendatang yang akan tinggal di Gambiran bisa memulai dari foto ruangan dan perkiraan anggaran. Kami bantu menyusun pilihan yang masuk akal."
+  },
+  "tegalsari": {
+   "judul": "Tegalsari: gorden untuk rumah yang rapi dan tahan pakai",
+   "adegan": "Rumah di Tegalsari banyak dikelilingi lahan terbuka, sehingga debu dan matahari siang jadi bagian keseharian. Gorden yang mudah dirawat dan kainnya kuat biasanya dicari. Menanyakan cara perawatan sejak awal membantu gorden awet lebih lama.",
+   "perantau": "Perantau Tegalsari dapat memilih gorden untuk rumah orang tua dengan bantuan foto dan ukuran lewat WhatsApp, tanpa perlu pulang dulu.",
+   "pendatang": "Orang yang akan pindah ke Tegalsari bisa bertanya soal kain yang mudah dirawat untuk rumah di dekat lahan terbuka."
+  },
+  "muncar": {
+   "judul": "Muncar yang sibuk sejak subuh, dan gorden yang menjaga tidur siang",
+   "adegan": "Muncar bergerak dari subuh. Pelabuhan perikanan dan usaha pengolahan ikan membuat banyak orang bekerja bergantian, termasuk tidur di siang hari. Kamar yang gelap dan tenang jadi kebutuhan nyata, dan di situlah gorden blackout berguna. Untuk ruang tamu, vitrase menjaga tampilan tetap terang dan rapi.",
+   "perantau": "Warga Muncar yang merantau, termasuk yang bekerja di kapal atau luar negeri, bisa mengurus gorden rumah lewat WhatsApp. Keluarga cukup menyiapkan ukuran, lalu kami bantu detailnya.",
+   "pendatang": "Pendatang yang akan tinggal di Muncar dan bekerja dengan jam tidak menentu sebaiknya mulai dari kamar. Tanyakan gorden blackout untuk kamar tidur."
+  },
+  "blimbingsari": {
+   "judul": "Blimbingsari: dekat Rogojampi, tenang seperti desa",
+   "adegan": "Blimbingsari dekat dengan Rogojampi, tetapi suasana rumahnya lebih tenang. Orang yang tinggal di sini sering memilih gorden yang hangat dan sederhana. Dengan ukuran yang tepat, hasil pemasangan terlihat rapi tanpa perlu model yang rumit.",
+   "perantau": "Perantau asal Blimbingsari bisa menyiapkan gorden rumah keluarga dari jauh. Kirim foto jendela lewat WhatsApp, lalu kami bantu mengurutkan pilihan.",
+   "pendatang": "Calon penghuni baru Blimbingsari dapat konsultasi gratis sebelum pindah, lengkap dengan saran tipe untuk tiap ruang."
+  },
+  "siliragung": {
+   "judul": "Siliragung: rumah sederhana yang ingin tetap tampak rapi",
+   "adegan": "Rumah di Siliragung banyak berada di tengah desa dan perkebunan. Pemiliknya biasanya ingin gorden yang rapi tetapi tidak berlebihan. Ukuran yang akurat dan bahan yang sesuai kebutuhan ruang sering lebih penting daripada model yang rumit.",
+   "perantau": "Warga Siliragung di perantauan bisa mengirim ukuran jendela lewat WhatsApp. Kami bantu menaksir kebutuhan dan menjelaskan pilihan dengan bahasa sederhana.",
+   "pendatang": "Pendatang yang akan menetap di Siliragung bisa bertanya dulu soal tipe kain untuk rumah di dekat perkebunan."
+  },
+  "bangorejo": {
+   "judul": "Bangorejo: sawah, kebun, dan gorden yang pas dengan keduanya",
+   "adegan": "Bangorejo berada di antara pertanian dan perkebunan. Cahaya yang masuk ke rumah bisa sangat terang di siang hari, sehingga vitrase untuk menyaring silau jadi berguna. Di kamar tidur, gorden yang lebih rapat membantu istirahat siang.",
+   "perantau": "Perantau Bangorejo bisa mengatur gorden rumah orang tua tanpa pulang: kirim ukuran, pilih tipe, lalu atur jadwal lewat WhatsApp.",
+   "pendatang": "Orang luar Banyuwangi yang akan tinggal di Bangorejo bisa menanyakan pilihan kain untuk rumah di wilayah selatan yang terang."
+  },
+  "purwoharjo": {
+   "judul": "Purwoharjo: angin pesisir dan jendela yang sering dibuka",
+   "adegan": "Purwoharjo punya wilayah pesisir dan pertanian. Rumah di sini sering membuka jendela untuk angin, sehingga gorden yang ringan dan mudah dicuci lebih praktis. Untuk bagian yang terkena sinar langsung, lapisan vitrase membantu menjaga ruangan tetap nyaman.",
+   "perantau": "Warga Purwoharjo yang merantau bisa mengurus gorden rumah keluarga lewat WhatsApp, dari memilih tipe sampai menyepakati jadwal pemasangan.",
+   "pendatang": "Pendatang yang tertarik tinggal di Purwoharjo bisa bertanya soal bahan yang sesuai untuk rumah dekat pesisir."
+  },
+  "tegaldlimo": {
+   "judul": "Tegaldlimo: penginapan dekat Alas Purwo dan tamu yang ingin tidur nyenyak",
+   "adegan": "Di sekitar Alas Purwo, banyak penginapan menyambut wisatawan yang berangkat pagi sekali dan pulang larut. Mereka butuh kamar yang gelap dan tenang. Pemilik penginapan di Tegaldlimo biasanya bertanya tentang gorden blackout, vitrase untuk teras, dan jumlah titik yang perlu dipasang.",
+   "perantau": "Pemilik penginapan di Tegaldlimo yang tinggal di luar kota bisa mengurus kebutuhan gorden lewat WhatsApp dan berkoordinasi dengan pengelola di lokasi.",
+   "pendatang": "Pendatang yang akan membuka penginapan di Tegaldlimo bisa konsultasi untuk kebutuhan lebih dari satu kamar. Sampaikan jumlah ruang dan ukuran jendela."
+  },
+  "pesanggaran": {
+   "judul": "Pesanggaran dan Pulau Merah: gorden untuk rumah dan penginapan pantai",
+   "adegan": "Pesanggaran dikenal lewat pantai seperti Pulau Merah. Rumah dan penginapan di sini menerima banyak cahaya dan angin laut. Gorden dan vitrase perlu enak dilihat, tapi juga mudah dirawat. Kamar yang menghadap pantai biasanya butuh lapisan yang bisa menutup rapat saat tamu ingin beristirahat.",
+   "perantau": "Warga Pesanggaran di perantauan, atau pemilik penginapan di luar kota, bisa mengurus gorden lewat WhatsApp tanpa harus hadir di lokasi.",
+   "pendatang": "Orang luar Banyuwangi yang ingin tinggal atau membuka usaha di Pesanggaran bisa menanyakan pilihan gorden untuk rumah dekat pantai."
+  },
+  "glagah": {
+   "judul": "Glagah, rumah Osing, dan gorden yang menghormati suasana",
+   "adegan": "Glagah dikenal dengan desa adat Osing seperti Kemiren dan wisata budayanya. Orang yang menata rumah atau homestay di sini sering ingin gorden yang menyatu dengan suasana, bukan mencolok. Warna hangat dan bahan yang jatuh lembut biasanya cocok.",
+   "perantau": "Warga Glagah di perantauan bisa mengurus gorden rumah keluarga atau homestay dari jauh lewat WhatsApp, dengan foto dan ukuran sebagai bahan awal.",
+   "pendatang": "Pendatang yang akan tinggal atau mengelola homestay di Glagah bisa konsultasi dulu agar gorden sesuai suasana setempat."
+  },
+  "licin": {
+   "judul": "Licin, kaki Ijen, dan homestay yang ingin terasa hangat",
+   "adegan": "Di Licin, udara sejuk dan wisatawan yang berangkat dini hari menuju Ijen membuat homestay perlu kamar yang hangat dan gelap saat tamu tidur. Gorden blackout menjawab kebutuhan itu, sementara vitrase membuat ruang bersama tetap terang.",
+   "perantau": "Pengelola homestay asal Licin yang berada di luar kota bisa mengurus gorden lewat WhatsApp. Kirim jumlah kamar dan ukuran jendela, lalu kami bantu menyusun kebutuhan.",
+   "pendatang": "Calon pemilik homestay baru di Licin bisa meminta bantuan menghitung kebutuhan gorden per kamar sejak awal."
+  },
+  "giri": {
+   "judul": "Giri: dekat kota, dekat banyak pilihan, dan tetap butuh yang pas",
+   "adegan": "Giri dekat dengan pusat kota, dengan perumahan, hotel, dan area usaha. Pilihan banyak, tetapi tidak semua cocok dengan ukuran jendela dan gaya rumah Anda. Mulai dari ukuran yang akurat membuat pencarian lebih mudah dan hasilnya lebih rapi.",
+   "perantau": "Warga Giri yang merantau bisa menyiapkan gorden untuk rumah atau kos-kosan lewat WhatsApp. Kirim ukuran dan foto, lalu kami bantu menyusun penawaran.",
+   "pendatang": "Orang luar Banyuwangi yang akan tinggal di Giri dapat konsultasi sebelum pindah, termasuk untuk perumahan dan ruang usaha."
+  },
+  "banyuwangi": {
+   "judul": "Pusat kota Banyuwangi: kafe, kantor, dan rumah yang ingin tampil rapi",
+   "adegan": "Di pusat kota Banyuwangi, kafe, hotel, perkantoran, dan ruko berdiri berdekatan dengan perumahan. Gorden di sini sering harus tampil rapi untuk tamu, sambil tetap praktis. Roller blinds atau vertical blinds cocok untuk bukaan lebar, sedangkan rumah biasanya memadukan gorden dan vitrase.",
+   "perantau": "Warga kota Banyuwangi yang bekerja di luar kota atau luar negeri bisa mengurus gorden rumah atau usaha lewat WhatsApp, termasuk berdiskusi dengan keluarga yang menunggu di rumah.",
+   "pendatang": "Pendatang yang akan tinggal atau membuka usaha di kota Banyuwangi bisa konsultasi sebelum pindah, baik untuk rumah, kafe, maupun kantor."
+  },
+  "kalipuro": {
+   "judul": "Kalipuro dan Ketapang: rumah bagi yang sering datang dan pergi",
+   "adegan": "Kalipuro mencakup kawasan pelabuhan Ketapang dan permukiman di sekitarnya. Banyak penghuninya sering bepergian, jadi rumah perlu rapi dan mudah dirawat saat ditinggal. Gorden dengan bahan tahan debu dan ukuran tepat membuat rumah tetap terlihat terjaga.",
+   "perantau": "Warga Kalipuro yang sering bepergian atau merantau bisa mengurus gorden lewat WhatsApp dan meminta keluarga menyambut tim pemasangan.",
+   "pendatang": "Pendatang yang akan tinggal di dekat Ketapang bisa konsultasi dulu sebelum pindah agar rumah siap saat tiba."
+  },
+  "wongsorejo": {
+   "judul": "Wongsorejo, ujung utara: jauh dari kota tapi tidak jauh dari bantuan",
+   "adegan": "Wongsorejo berada di ujung utara Banyuwangi, dekat pesisir dan kawasan Taman Nasional Baluran. Letaknya jauh dari pusat kota, tetapi urusan gorden tidak harus ikut jauh. Konsultasi dan pemilihan bisa dilakukan lewat WhatsApp, dan jadwal pengukuran serta pemasangan disepakati bersama.",
+   "perantau": "Warga Wongsorejo di perantauan bisa mengurus gorden rumah keluarga dari jauh, mulai dari ukuran, pilihan tipe, sampai jadwal.",
+   "pendatang": "Pendatang yang akan tinggal atau mengelola penginapan di Wongsorejo bisa konsultasi dulu lewat WhatsApp sebelum tiba."
+  }
+ }
+}

@@ -445,6 +445,8 @@ function ulasanHtml(ringkas = false) {
 // ---------- HALAMAN PER KECAMATAN (data/wilayah.json) ----------
 let wilayahData = [];
 try { wilayahData = rj('data/wilayah.json').wilayah || []; } catch (e) { warn.push('data/wilayah.json tidak terbaca: ' + e.message); }
+let ceritaData = {};
+try { ceritaData = rj('data/cerita-wilayah.json').cerita || {}; } catch (e) { warn.push('data/cerita-wilayah.json tidak terbaca: ' + e.message); }
 const wUrl = (w) => `/wilayah/gorden-${w.slug}/`;
 const wByNama = new Map(wilayahData.map((w) => [w.nama, w]));
 const hargaCustomTeks = () => tipeCfg.filter((x) => x.harga_min).map((x) => `${x.nama} ${rentang(x)}`).join(', ');
@@ -457,6 +459,29 @@ ${ZONA.map((z) => { const L = wilayahData.filter((w) => w.zona === z); return L.
 <div class="prose" style="margin-top:46px"><p>Lihat juga <a href="/katalog/">katalog produk</a>, <a href="/produk/gorden-custom/">harga gorden custom</a>, dan <a href="/faq/">pertanyaan umum</a>.</p></div></div>
 ${ctaBand('Konsultasi', 'Ceritakan lokasi dan kebutuhan Anda.', 'Sampaikan kecamatan, jenis ruang, dan ukuran jendela.', 'Halo ISHMA Gorden, saya ingin konsultasi gorden. Lokasi saya di kecamatan: ')}`;
   layout({ url: '/wilayah/', title: 'Wilayah Layanan Gorden Seluruh Banyuwangi | ISHMA Gorden', desc: `Daftar ${wilayahData.length} kecamatan di Banyuwangi yang dilayani konsultasi gorden, vitrase, dan blinds oleh ISHMA Gorden Genteng. Pilih kecamatan Anda.`, body, crumbs });
+}
+function ceritaHtml(w) {
+  const c = ceritaData[w.slug];
+  if (!c) return '';
+  const n = esc(w.nama);
+  const adalah = w.nama === 'Genteng';
+  const dekat = (w.tetangga || []).map((x) => wByNama.get(x)).filter(Boolean);
+  return `<h2>${esc(c.judul)}</h2>
+<p>${esc(c.adegan)}</p>
+<p><em>Cerita di atas adalah ilustrasi, bukan kisah pelanggan nyata.</em></p>
+<h2>Cara pasang gorden di ${n}</h2>
+<ol><li>Kirim kecamatan, foto ruangan, dan perkiraan ukuran jendela lewat WhatsApp ${esc(site.whatsappTampil)}.</li><li>Kami bantu memilih jenis kain dan tipe Standart, Premium, atau Deluxe.</li><li>Pengukuran, pengiriman, dan pemasangan gratis untuk seluruh Banyuwangi dan sekitarnya; jadwal dikonfirmasi lewat WhatsApp.</li></ol>
+<h2>Harga gorden di ${n}</h2>
+<p>Harga gorden custom fullset per meter, mulai dari: ${esc(hargaCustomTeks())}. Harga akhir bergantung pada kain, ukuran, dan model. Lihat juga <a href="/katalog/daftar-harga/">daftar harga</a>.</p>
+<h2>Gorden terdekat dari ${n}</h2>
+<p>${adalah ? `Showroom ${esc(site.nama)} ada di Genteng, jadi Anda bisa melihat kain langsung.` : `Showroom ${esc(site.nama)} ada di Genteng. Untuk Kecamatan ${n}, Anda tidak perlu datang dulu: konsultasi bisa lewat WhatsApp, dan tim kami melayani ukur dan pasang di lokasi.`}${dekat.length ? ` Kecamatan sekitar: ${dekat.map((x) => `<a href="${wUrl(x)}">${esc(x.nama)}</a>`).join(', ')}.` : ''}</p>
+<h2>Mudahnya mencari gorden di ${n}</h2>
+<ul><li>Cukup satu chat WhatsApp berisi foto ruangan dan ukuran.</li><li>Pilihan dijelaskan dengan bahasa sederhana, tanpa paksaan.</li><li>Ukur, kirim, dan pasang gratis di wilayah Anda.</li></ul>
+<h2>Untuk warga ${n}, perantau, dan calon pendatang</h2>
+<h3>Warga sekitar dan warga Banyuwangi</h3><p>Warga ${n} dan sekitarnya bisa konsultasi kapan saja lewat WhatsApp. Online 24 jam; showroom buka sesuai jam kerja.</p>
+<h3>Warga Banyuwangi di luar kota, daerah, atau luar negeri</h3><p>${esc(c.perantau)}</p>
+<h3>Warga luar Banyuwangi yang ingin tinggal di ${n}</h3><p>${esc(c.pendatang)}</p>
+`;
 }
 function pageWilayah(w) {
   const url = wUrl(w);
@@ -477,6 +502,7 @@ function pageWilayah(w) {
   const body = `${pageHero(crumbs, `Banyuwangi ${w.zona.toLowerCase()}`, `Gorden ${w.nama}, Banyuwangi.`, adalah ? `Showroom ${site.nama} ada di Genteng. Lihat sampel kain, harga, dan hasil pemasangan.` : `Konsultasi gorden, vitrase, dan blinds untuk Kecamatan ${w.nama}: jawaban singkat, kebutuhan setempat, dan kisaran harga.`)}
 <div class="wrap main"><div class="prose">
 <div class="notice"><strong>Jawaban singkat:</strong> ${esc(jawab)}</div>${ulasanHtml(true)}
+${ceritaHtml(w)}
 <h2>Kebutuhan gorden di ${esc(w.nama)}</h2><p>${esc(w.ciri)}</p>
 <ul>${w.kebutuhan.map((k) => `<li>${esc(k)}</li>`).join('')}</ul>
 ${adalah && site.tampilkanAlamat && site.alamat ? `<h2>Alamat dan jam buka showroom</h2><p>${esc(site.alamat)}</p>${jamHtml()}${site.gmapsUrl ? `<p><a class="btn btn-line btn-sm" href="${esc(site.gmapsUrl)}" rel="noopener">Buka di Google Maps</a></p>` : ''}` : ''}
@@ -493,6 +519,7 @@ ${dekat.length ? `<h2>Kecamatan lain yang kami layani</h2><ul class="chips">${de
 ${ctaBand('Konsultasi', `Tertarik gorden untuk ${w.nama}?`, 'Kirim ukuran jendela dan foto ruangan, kami bantu arahkan pilihannya.', msg)}`;
   const ld = [
     { '@type': 'FAQPage', mainEntity: faqAll.map((f) => ({ '@type': 'Question', name: f.t, acceptedAnswer: { '@type': 'Answer', text: f.j } })) },
+    ...(ceritaData[w.slug] ? [{ '@type': 'Article', headline: ceritaData[w.slug].judul, description: ceritaData[w.slug].adegan.slice(0, 200), inLanguage: 'id-ID', datePublished: TODAY, dateModified: TODAY, mainEntityOfPage: abs(url), author: { '@type': 'Organization', name: site.nama }, publisher: { '@id': abs('/#bisnis') } }] : []),
     { '@type': 'Service', name: `Konsultasi gorden, vitrase, dan blinds di ${w.nama}`, serviceType: 'Penjualan dan konsultasi gorden', provider: { '@type': 'LocalBusiness', name: site.nama, url: abs('/') }, areaServed: { '@type': 'AdministrativeArea', name: `${w.nama}, Banyuwangi` }, url: abs(url) },
   ];
   layout({ url, title: `Gorden ${w.nama} Banyuwangi - Konsultasi & Harga | ISHMA Gorden`, desc: `Gorden, vitrase, dan blinds untuk ${w.nama}, Banyuwangi: gratis konsultasi, ukur, kirim, dan pasang. Harga gorden custom per meter. ISHMA Gorden Genteng.`.slice(0, 160), body, ld, crumbs });
